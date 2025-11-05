@@ -1,16 +1,35 @@
-# React + Vite
+# 🎯 SlotSwapper – Smart Slot & Event Swapping App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+SlotSwapper is a full-stack web application where users can create events (time slots), mark them as swappable, and request other users to exchange their slots. This project is designed for internship submission and demonstrates real-world features like authentication, protected routes, state management, API integration, and (planned) real-time updates using Socket.io.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✅ Features Implemented
 
-## React Compiler
+✔ User Authentication (Register / Login / Logout)  
+✔ Protected Routes using JWT Token + PrivateRoute  
+✔ Dashboard to Create & Manage Events  
+✔ Mark Event as `SWAPPABLE` or `BUSY`  
+✔ Marketplace – View swappable events from other users  
+✔ Send Swap Requests to Other Users  
+✔ Requests Page – View Incoming / Outgoing requests  
+✔ Accept / Reject Swap Requests  
+✔ Toast Notifications (Success / Error messages)  
+✔ React + Tailwind UI with clean design  
+✔ Socket.io Frontend Connection (Event-based real-time updates – ready)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 📌 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Frontend     | Backend (Upcoming) | Database (Upcoming) |
+|--------------|---------------------|----------------------|
+| React (Vite) | Node.js + Express   | MongoDB (Mongoose)  |
+| Tailwind CSS | JWT Auth            |                     |
+| React Router | Socket.io           |                     |
+| React Query (optional) | REST API |                     |
+
+---
+
+## 📁 Folder Structure
+
